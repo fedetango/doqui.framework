@@ -1,0 +1,29 @@
+{
+	"path": "lib1",
+	"index": [
+		{
+			"title": "Lib Category1 A",
+			"index": [
+					{
+						"icon": "house",
+						"title": "Un libro con un titulo largo",
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+					},
+				{
+					"path": "https://doqui.xyz/examples/books/book-example1"
+					}
+				]
+			},
+		{
+			"title": "Lib Category2",
+			"index": [
+				{
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+					},
+				{
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+					}
+				]
+			}
+		]
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> DOQUI Reader </title>
+    <script type="module">
+        import { BookReader } from './reader.js';
+        window.bookReader = new BookReader();
+        document.querySelector('main').appendChild(window.bookReader);
+
+		window.bookReader.load('/books/bookExample1');
+
+    </script>
+	<style>
+		html {
+			height: 100%;
+		}
+		body {
+			margin: 0px;
+			height: 100%;
+		}
+		main {
+			height: 100%;
+		}
+	</style>
+</head>
+<body>
+    <main>
+
+    </main>
+</body>
+</html>

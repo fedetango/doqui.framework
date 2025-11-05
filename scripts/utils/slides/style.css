@@ -1,0 +1,22 @@
+tab-manager {
+    display: grid;
+}
+tab-slide {
+    grid-column: 1;
+    grid-row: 1;
+    transition: opacity 0.3s;
+    z-index: 1;
+    max-height: none;
+	min-width: 100%;
+}
+tab-slide:not([select]) {
+    opacity: 0;
+    transition: all 0.3s;
+    z-index: 0;
+    max-height: 0px;
+	height: 0px;
+	overflow: hidden;
+}
+tab-switcher {
+    display: contents;
+}

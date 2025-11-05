@@ -1,0 +1,1 @@
+La arquitectura básica de OPINAR, se basa en locaciones que responden a un path y son administradas por una aplicación.

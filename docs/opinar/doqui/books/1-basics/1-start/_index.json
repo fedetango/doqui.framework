@@ -1,0 +1,32 @@
+{
+	"type": "book",
+	"title": "OPINAR",
+	"main": "/before",
+	"libraryPath": "/docs/opinar/doqui/library",
+	"index": [
+		{
+			"title": "Antes de empezar",
+			"path": "before",
+			"index": [
+				{
+					"title": "",
+					"path": "before"
+				}
+			]
+		},
+		{
+			"title": "Introducción",
+			"path": "introduction",
+			"index": [
+				{
+					"title": "¿Qué es OPINAR?",
+					"path": "what-is-opinar"
+				},
+				{
+					"title": "¿Qué es OPINAR?",
+					"path": "what"
+				}
+			]
+		}
+	]
+}

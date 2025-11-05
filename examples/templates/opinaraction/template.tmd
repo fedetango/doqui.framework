@@ -1,0 +1,11 @@
+# ${{class.title}}
+
+$VAR{{class.description}}
+
+# Argumentos
+$TABLE{{schema: calss.schema; data: class.data}}
+
+# Salida
+$
+
+$IMPORT_MD{{class.exaples}}

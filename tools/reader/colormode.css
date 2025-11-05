@@ -1,0 +1,12 @@
+/* Modos de color */
+body[color-mode="dark"] {
+	--GRAY-DARK: #ffffff;
+	--GRAY-LIGTH: #393939;
+	--VERY-LIGTH: rgba(255, 255, 255, 0.32);
+	--BACK-COLOR: #000000;
+	--FONT-COLOR: white;
+}
+
+color-button {
+	display: flex;
+}

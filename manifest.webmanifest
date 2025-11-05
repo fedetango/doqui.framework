@@ -1,0 +1,27 @@
+{
+	"short_name": "DOQUI Reader",
+	"name": "DOQUI Reader",
+	"description": "DOQUI Reader.",
+	"start_url": "/index.html",
+	"scope": "/",
+	"background_color": "green",
+	"theme_color": "green",
+	"display": "standalone",
+	"orientation": "any",
+	"icons": [
+		{
+			"src": "/imgs/marca1.png",
+			 "type": "image/png",
+			"sizes": "512x512"
+  		}
+	],
+	"screenshots": [
+		{
+			"src": "/screenshot.png",
+      "sizes": "2100x4025",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Wonder Widgets"
+    }
+	 ]
+}

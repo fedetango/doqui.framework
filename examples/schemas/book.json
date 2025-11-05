@@ -1,0 +1,165 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/person.schema.json",
+	"title": "Person",
+	"description": "A person object",
+	"type": "object",
+	"required": ["firstName", "lastName", "age", "email"],
+	"properties": {
+		"firstName": {
+			"type": "string",
+			"title": "First Name",
+			"description": "The person's first name",
+			"minLength": 1,
+			"maxLength": 50
+		},
+		"lastName": {
+			"type": "string",
+			"title": "Last Name",
+			"description": "The person's last name",
+			"minLength": 1,
+			"maxLength": 50
+		},
+		"sabors": {
+			"title": "Sabores",
+			"type": "object",
+			"properties": {
+				"apple": { "type": "string" },
+				"banana": { "type": "string" },
+				"box": {
+					"type": "object",
+					"properties": {
+						"algo": {
+							"type": "number"
+						}
+					}
+				}
+			}
+		},
+		"age": {
+			"type": "integer",
+			"title": "Age",
+			"description": "The person's age in years",
+			"minimum": 0,
+			"maximum": 120
+		},
+		"email": {
+			"type": "string",
+			"title": "Email",
+			"description": "The person's email address",
+			"format": "email"
+		},
+		"phone": {
+			"type": "string",
+			"title": "Phone Number",
+			"description": "The person's phone number",
+			"pattern": "^\\+?[1-9]\\d{1,14}$"
+		},
+		"address": {
+			"$ref": "#/definitions/address"
+		},
+		"tags": {
+			"type": "array",
+			"title": "Tags",
+			"description": "A list of tags",
+			"items": {
+				"type": "string",
+				"minLength": 1
+			},
+			"minItems": 1,
+			"uniqueItems": true
+		},
+		"isActive": {
+			"type": "boolean",
+			"title": "Is Active",
+			"description": "Is the person currently active?"
+		},
+		"balance": {
+			"type": "number",
+			"title": "Balance",
+			"description": "The person's account balance",
+			"exclusiveMinimum": 0
+		},
+		"createdAt": {
+			"type": "string",
+			"title": "Created At",
+			"description": "The date the record was created",
+			"format": "date-time"
+		},
+		"contacts": {
+			"type": "array",
+			"title": "Contacts",
+			"description": "A list of contact persons",
+			"items": {
+				"type": "object",
+				"properties": {
+					"name": {
+						"type": "string",
+						"title": "Name",
+						"description": "The contact person's name",
+						"minLength": 1,
+						"maxLength": 50
+					},
+					"relationship": {
+						"type": "string",
+						"title": "Relationship",
+						"description": "The relationship to the person",
+						"minLength": 1,
+						"maxLength": 50
+					},
+					"phone": {
+						"type": "string",
+						"title": "Phone",
+						"description": "The contact person's phone number",
+						"pattern": "^\\+?[1-9]\\d{1,14}$"
+					},
+					"email": {
+						"type": "string",
+						"title": "Email",
+						"description": "The contact person's email address",
+						"format": "email"
+					}
+				},
+				"required": ["name", "relationship"]
+			}
+		}
+	},
+	"additionalProperties": false,
+	"definitions": {
+		"address": {
+			"type": "object",
+			"title": "Address",
+			"description": "The person's address",
+			"properties": {
+				"streetAddress": {
+					"type": "string",
+					"title": "Street Address",
+					"description": "The street address",
+					"minLength": 1,
+					"maxLength": 100
+				},
+				"city": {
+					"type": "string",
+					"title": "City",
+					"description": "The city",
+					"minLength": 1,
+					"maxLength": 50
+				},
+				"state": {
+					"type": "string",
+					"title": "State",
+					"description": "The state",
+					"minLength": 1,
+					"maxLength": 50
+				},
+				"postalCode": {
+					"type": "string",
+					"title": "Postal Code",
+					"description": "The postal code",
+					"pattern": "^\\d{5}(-\\d{4})?$"
+				}
+			},
+			"required": ["streetAddress", "city", "state", "postalCode"]
+		}
+	}
+}

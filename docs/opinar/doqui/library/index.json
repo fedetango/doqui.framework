@@ -1,0 +1,197 @@
+{
+	"title": "OPINAR Library",
+	"path": "opinar",
+	"index": [
+
+		{
+			"title": "Básico",
+			"index": [
+				{
+					"title": "Visión general",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/1-basics/1-start"
+				},
+				{
+					"title": "Flujo de acción",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/1-basics/2-action-flow"
+				}
+			]
+		},
+
+		{
+			"title": "Flujos semánticos",
+			"index": [
+				{
+					"title": "Flujo de Apicación",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/2-action-flow/1-action-flow"
+				},
+				{
+					"title": "Estructurados",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"title": "Ecosistemas",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"title": "Autorización",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"title": "Flujo de Actualización",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"title": "Flujo de Cache",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				}
+			]
+		},
+
+		{
+			"title": "Adaptaciones",
+			"index": [
+				{
+					"title": "OPINAR HTTP",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"title": "OPINAR JSON RTC",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"title": "OPINAR Class Interface (OCI)",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				}
+			]
+		},
+
+
+		{
+			"title": "Referencias",
+			"index": [
+				{
+					"icon": "list_alt",
+					"title": "Tipos de locaciones",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"icon": "list_alt",
+					"title": "Comandos",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"icon": "list_alt",
+					"title": "Capacidades",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"icon": "list_alt",
+					"title": "Ecosistemas",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				}
+			]
+		},
+
+		{
+			"title": "Mecanismos",
+			"index": [
+				{
+					"icon": "list_alt",
+					"title": "Mecanismos de Autorización",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"icon": "list_alt",
+					"title": "Mecanismos de Actualización",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				}
+			]
+		},
+
+
+
+		{
+			"title": "- Otras Librerías  -",
+			"index": [
+
+			]
+		},
+
+
+		{
+			"title": "Notaciones",
+			"index": [
+				{
+					"title": "FieldMapNotation",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"title": "MatchMatrix",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				},
+				{
+					"title": "SetMatrix",
+					"path": "https://doqui.xyz/docs/opinar/doqui/books/basics/start"
+				}
+			]
+		},
+
+		{
+			"title": "Meta Esquemas",
+			"index": [
+				{
+					"title": "Object Interface (OBIN)",
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+				},
+				{
+					"title": "Field Control Interface (FCI)",
+					"path": "https://doqui.xyz/examples/books/book-example1"
+				}
+			]
+		},
+
+		{
+
+			"title": "Esquemas Estandarizados",
+			"index": [
+
+				{
+					"title": "Librería Estandarizada de Esquemas (DATIN)",
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+				}
+
+			]
+
+		},
+
+		{
+
+			"title": "MetaPoint",
+			"index": [
+
+				{
+					"title": "MetaPoint",
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+				}
+
+			]
+
+		},
+
+
+		{
+			"title": "- Drivers  -",
+			"index": [ ]
+		},
+
+		{
+			"title": "Drivers de Servidor",
+			"index": [
+				{
+					"title": "Driver Pack",
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+				}
+			]
+		}
+	]
+}

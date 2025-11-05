@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link href="https://fw.workos.cloud/style/main.css" rel="stylesheet">
+    <script src="index.mjs" type="module"></script>
+</head>
+<body>
+    <main>
+        <tab-manager class="work-area">
+            <tab-slide tab="map">
+                Mapa
+            </tab-slide>
+            <tab-slide tab="feed">
+                Feed
+            </tab-slide>
+            <tab-slide tab="add">
+                Add
+            </tab-slide>
+            <tab-slide tab="notify">
+                Notify
+            </tab-slide>
+            <tab-slide tab="Account">
+                Account
+            </tab-slide>
+        </tab-manager>
+        <tab-switcher class="button-bar" link=".work-area">
+            <button tab="map">
+                <icon> map </icon>
+            </button>
+            <button tab="feed">
+                <icon> view_list </icon>
+            </button>
+            <button tab="add">
+                <icon> add </icon>
+            </button>
+            <button tab="notify">
+                <icon> notifications </icon>
+            </button>
+            <button tab="account">
+                <icon> account_circle </icon>
+            </button>
+        </tab-switcher>
+    </main>
+    <footer>
+    </footer>
+</body>
+</html>

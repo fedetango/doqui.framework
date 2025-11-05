@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> DOQUI Reader </title>
+	<link rel="manifest" href="/manifest.webmanifest">
+    <script type="module">
+        import { BookReader } from '/tools/reader/reader.js';
+        window.bookReader = new BookReader();
+		setTimeout(function(){
+
+		}, 1000);
+        document.querySelector('main').appendChild(window.bookReader);
+
+		await window.bookReader.load('/examples/books/doqui-book');
+
+	</script>
+	<style>
+
+		html {
+			height: 100%;
+		}
+		body {
+			margin: 0px;
+			height: 100%;
+		}
+		main {
+			height: 100%;
+		}
+
+	</style>
+</head>
+<body>
+    <main>
+
+    </main>
+</body>
+</html>

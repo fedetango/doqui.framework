@@ -1,0 +1,27 @@
+{
+	"path": "lib1",
+	"index": [
+		{
+			"title": "Lib Category1 A",
+			"index": [
+				{
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+					},
+				{
+					"path": "https://doqui.xyz/examples/books/book-example1"
+					}
+				]
+			},
+		{
+			"title": "Lib Category2",
+			"index": [
+				{
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+					},
+				{
+					"path": "https://doqui.xyz/examples/books/doqui-book"
+					}
+				]
+			}
+		]
+}

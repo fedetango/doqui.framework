@@ -1,0 +1,50 @@
+{
+	"type": "book",
+	"title": "DOQUI",
+	"main": "/intro/press",
+	"library": "http://127.0.0.1:50161/libraries/doqui",
+	"index": [
+		{
+			"title": "Introducción a DOQUI",
+			"path": "intro",
+			"index": [
+				{
+					"title": "Presentación",
+					"path": "press",
+					"link": "/main.html"
+				}
+			]
+		},
+		{
+			"title": "Esquemas",
+			"path": "schemas",
+			"langs": ["es", "en"],
+			"index": [
+				{
+					"title": "Estructura general",
+					"path": "structure",
+					"contentType": "md"
+				},
+				{
+					"title": "Biblioteca",
+					"path": "articles",
+					"parser": "example-parser"
+				},
+				{
+					"title": "Libros",
+					"path": "books",
+					"template": "https://doqui.xyz/scripts/templates/uclass/template.tmd",
+					"data": "https://doqui.xyz/examples/references/book.json"
+				},
+				{
+					"title": "Artículos",
+					"path": "articles",
+					"index": [{
+
+					}]
+				}
+			]
+		}
+	],
+	"libraryPath": "https://doqui.xyz/examples/libraries/example1"
+}

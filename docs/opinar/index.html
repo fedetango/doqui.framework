@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> OPINAR DOCS </title>
+	<script type="module">
+        import { BookReader } from 'https://doqui.xyz/tools/reader/reader.js';
+        window.bookReader = new BookReader();
+		setTimeout(function(){
+
+		}, 1000);
+        document.querySelector('main').appendChild(window.bookReader);
+
+		window.bookReader.load('https://doqui.xyz/docs/opinar/doqui/books/1-basics/1-start');
+
+	</script>
+	<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+	<main>
+	</main>
+
+</body>
+</html>

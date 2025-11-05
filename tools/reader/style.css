@@ -1,0 +1,346 @@
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700&family=Material+Symbols+Rounded:wght@100..700&family=Material+Symbols+Sharp:wght@100..700&family=Material+Symbols+Two+Tone:wght@100..700&display=swap");
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/*@import url('https://fw.workos.cloud/style/main.css');*/
+
+
+
+body {
+	--GRAY-DARK: #4e4e4e;
+	--GRAY-LIGTH: #efefef;
+	--VERY-LIGTH: rgba(244, 244, 244, 0.32);
+	--BACK-COLOR: #ffffff;
+	--FONT-COLOR: black;
+}
+
+body {
+	color: var(--FONT-COLOR);
+	background-color: var(--BACK-COLOR);
+}
+
+book-reader {
+	--MENU-WIDTH: 450px;
+}
+book-reader[has-library="true"][library-open] {
+	--MENU-WIDTH: 800px;
+}
+
+book-reader[has-library="true"] .library-head {
+	display: flex;
+}
+book-reader[has-library="true"][library-open]  .library-head {
+
+}
+
+book-reader:not([has-library="true"][library-open]) .library-menu-content {
+	flex: 0;
+	padding-left: 0px;
+	padding-right: 0px;
+	border-width: 0px;
+	margin: 0px;
+}
+
+book-reader {
+	display: flex;
+	height: 100%;
+	font-family: 'roboto slab';
+	box-sizing: border-box;
+}
+book-menu {
+	display: flex;
+	position: relative;
+	flex-direction: column;
+	width: var(--MENU-WIDTH);
+	background-color: var(--GRAY-LIGTH);
+	color: var(--GRAY-DARK);
+	margin-left: 0%;
+	transition: 0.5s;
+	box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.25);
+	box-sizing: border-box;
+
+}
+
+/*Cabecera de menú */
+.book-menu-title {
+	display: flex;
+	align-items: center;
+}
+.book-menu-title > div {
+	flex: 1;
+}
+.book-menu-title h1 {
+	flex: 1;
+	margin: 0px;
+	padding: 16px;
+	font-size: 2em;
+	padding-right: 10px;
+}
+.switch-menu-button {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border: none;
+	width: 45px;
+	height: 45px;
+	background-color: var(--GRAY-DARK);
+	color: white;
+	z-index: 100;
+	align-self: flex-start;
+	opacity: 0.5;
+	padding: 0px;
+	background-color: rgba(0, 0, 0, 0.16);
+	border-radius: 100px 0px 0px 100px;
+}
+
+/* Cabecera de librería */
+.library-head {
+	display: flex;
+	padding: 16px;
+	cursor: pointer;
+	padding-top: 0px;
+}
+book-reader:not([has-library]) .library-head {
+	display: none;
+}
+.library-head * {
+	font-size: 16px;
+	transition: all 0.3s;
+}
+.library-head > span {
+	display: flex;
+}
+.library-head > span:first-child {
+	cursor: pointer;
+}
+.open-lib-icon, .close-lib-icon {
+	display: flex;
+	width: 20px;
+	overflow: hidden;
+}
+book-reader[library-open] .open-lib-icon {
+	width: 0px;
+}
+book-reader:not([library-open]) .close-lib-icon{
+	width: 0px;
+}
+
+/* Contenido de menú */
+.book-menu-content {
+	display: flex;
+	height: 100%;
+	box-sizing: border-box;
+	overflow-y: hidden;
+}
+.book-menu-content > div {
+	flex: 1;
+	padding: 10px;
+	overflow-y: scroll;
+	box-sizing: border-box;
+}
+
+/* Índices del menu */
+book-reader[menu-state="close"] book-menu {
+	margin-left: calc(-1 * var(--MENU-WIDTH));
+	cursor: pointer;
+}
+book-menu ul {
+	padding: 0px;
+	margin: 0px;
+	padding-left: 10px;
+	list-style: none;
+	font-family: 'roboto';
+	font-weight: 400;
+	font-size: 14px;
+}
+book-menu li[has-content] > span {
+	font-weight: 600;
+}
+.book-menu-index {
+	margin-left: 10px;
+	margin-top: 10px;
+}
+book-menu ul li {
+	display: flex;
+	align-items: center;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	cursor: pointer;
+}
+.item-content {
+	display: flex;
+	align-items: center;
+	padding: 5px;
+	width: 100%;
+}
+.item-content icon {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-right: 7px;
+	font-size: 20px;
+}
+.item-content:not(:has(h4)):hover {
+	background-color: var(--GRAY-DARK);
+	color: white;
+	border-radius: 5px;
+}
+.item-content > span {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor: pointer;
+}
+.item-content h4 {
+	font-weight: 500;
+	opacity: 0.5;
+	margin: 0px;
+}
+
+book-item {
+	width: 100%;
+}
+
+/* Indice de libreria */
+.library-menu-content {
+	height: 100%;
+	border-radius: 0px 5px 0px 0px;
+	transition: all 0.3s;
+}
+.library-menu-content ul {
+	padding: 0px;
+	margin: 0px;
+}
+.library-menu-content li:has(h4):not(:first-child) {
+	margin-top: 20px;
+}
+
+
+/* Barra de navegación */
+reader-bar {
+	display: flex;
+	align-items: center;
+	color: gray;
+	background-color: var(--GRAY-LIGTH);
+	height: 50px;
+	box-sizing: border-box;
+	z-index: 2;
+}
+
+reader-menu-button {
+	display: flex;
+	font-size: 1.3em;
+	overflow: hidden;
+	padding: 0px;
+	padding-right: 0px;
+	width: 0px;
+	transition: all 0.5s;
+}
+book-reader[menu-state="close"] reader-menu-button{
+	padding: 10px;
+	width: 20px;
+}
+
+reader-nav {
+	display: flex;
+	align-items: center;
+	padding: 10px;
+	font-size: 0.8em;
+	flex: 1;
+}
+reader-nav a {
+	margin-right: 5px;
+	margin-left: 5px;
+	font-family: 'roboto';
+	cursor: pointer;
+	font-weight: 600;
+}
+reader-nav a:hover {
+	text-decoration: underline;
+}
+reader-nav a:first-child {
+	margin-left: auto;
+}
+reader-nav span {
+	opacity: 0.5;
+}
+reader-nav span:last-child {
+	display: none;
+}
+reader-style {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	padding-right: 10px;
+	opacity: 0.5;
+}
+
+reader-area {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	box-sizing: border-box;
+	overflow-y: auto;
+}
+reader-area tab-manager, reader-area tab-area {
+	height: 100%;
+	box-sizing: border-box;
+}
+reader-area tab-manager * {
+	box-sizing: border-box;
+}
+
+
+
+/* Icon */
+icon {
+    font-family: 'Material Symbols Rounded';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;  /* Preferred icon size */
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr;
+
+    /* Support for all WebKit browsers. */
+    -webkit-font-smoothing: antialiased;
+
+    /* Support for Safari and Chrome. */
+    text-rendering: optimizeLegibility;
+
+    /* Support for Firefox. */
+    -moz-osx-font-smoothing: grayscale;
+
+    /* Support for IE. */
+    font-feature-settings: 'liga';
+
+    /* No seleccionable */
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+
+}
+
+
+
+@media (max-width: 700px) {
+	book-menu {
+		position: absolute;
+		z-index: 2;
+		width: 80vw;
+	}
+	book-reader[menu-state="close"] book-menu {
+		width: 0vw;
+	}
+	book-reader[menu-state="open"] reader-area {
+		opacity: 0.7;
+		filter: blur(0.6px);
+		transition: all 0.5s;
+	}
+}

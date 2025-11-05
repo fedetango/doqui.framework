@@ -1,0 +1,21 @@
+{
+	"title": "Libro de la selva",
+	"index": [
+		{
+			"title": "Supervivencia",
+			"path": "supervivencia",
+			"index": [
+				{ "title": "Article 1", "path": "art1" },
+				{ "title": "Article 2" },
+				{
+					"title": "Casar",
+					"path": "casar",
+					"index": [
+						{ "path": "art1", "title": "Article 1" },
+						{ "path": "art2", "title": "Article 2" }
+					]
+				}
+			]
+		}
+	]
+}
